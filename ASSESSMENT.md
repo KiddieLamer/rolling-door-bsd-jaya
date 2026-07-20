@@ -26,7 +26,7 @@ Tujuan utama:
 | Perkiraan lokasi | Area BSD / Serpong, Tangerang Selatan, Banten |
 | Google Place ID | `0x2e69ef00698b79e9:0x6dc142658eeb654c` |
 | Tautan Maps | [Google Maps](https://www.google.com/maps/place/ROLLING+DOOR+SERVICE+JAYA+ABADI/@-6.3136439,106.7424516,17z) |
-| Nomor telepon (WA) | 0898-7523-009 (628987523009) |
+| Nomor telepon (WA) | 0895-3205-69807 (62895320569807) |
 | Jam operasional | Senin–Sabtu 08.00–17.00 · Darurat 24 jam *(di-generate)* |
 | Rating & review | 4.8 ★ dari 47 review *(di-generate — verifikasi di GBP)* |
 
@@ -43,7 +43,7 @@ Konsistensi NAP adalah fondasi SEO lokal. Nama, alamat, dan telepon harus **iden
 |---|---|---|
 | Name | Rolling Door Service Jaya Abadi | BSD Jaya Service |
 | Address | Jl. Raya Serpong No. 45, BSD City, Tangerang Selatan, Banten 15310 *(di-generate)* | Jl. Raya Serpong No. 45, BSD City, Tangerang Selatan, Banten 15310 |
-| Phone | 0898-7523-009 (628987523009) | 0898-7523-009 (WA utama) |
+| Phone | 0895-3205-69807 (62895320569807) | 0895-3205-69807 (WA utama) |
 
 **Rekomendasi:** Gunakan format nama `BSD Jaya Service` secara konsisten. Hindari variasi seperti "BSD Jaya", "Jaya Service BSD", atau "BSD Jaya Rolling Door" di listing lain karena memecah sinyal SEO.
 

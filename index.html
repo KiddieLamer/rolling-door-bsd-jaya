@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
   <title>BSD Jaya Service — Jasa Rolling Door BSD & Tangerang</title>
   <meta name="description" content="BSD Jaya Service — jasa pasang, servis, & sparepart rolling door untuk rumah, ruko, dan pabrik di BSD, Serpong, & Tangerang Selatan. Teknisi berpengalaman, bergaransi, siap 24 jam." />
   <meta name="keywords" content="rolling door BSD, service rolling door Tangerang, pasang rolling door Serpong, rolling door murah BSD, perbaikan rolling door, BSD Jaya Service" />
@@ -42,6 +49,31 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "BSD Jaya Service",
+    "description": "Jasa pasang, servis, & sparepart rolling door dan folding gate untuk rumah, ruko, dan pabrik di BSD, Serpong, & Tangerang Selatan.",
+    "url": "https://bsdjayaservice.biz.id",
+    "telephone": "+62895320569807",
+    "priceRange": "Rp",
+    "areaServed": ["Jakarta", "Bogor", "Depok", "Tangerang", "Bekasi", "BSD City", "Serpong", "Gading Serpong", "Tangerang Selatan", "Ciputat", "Pamulang", "Pondok Aren", "Bintaro"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tangerang Selatan",
+      "addressRegion": "Banten",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -6.3471321,
+      "longitude": 106.7020388
+    },
+    "sameAs": ["https://maps.app.goo.gl/DVHK9heY9fcKW3xC6"]
+  }
+  </script>
 </head>
 <body>
   <section class="relative h-screen w-screen overflow-hidden">
@@ -183,8 +215,8 @@
       <h2 class="font-askan text-white text-2xl mb-1">Area Layanan</h2>
       <p class="text-white/60 text-sm mb-4">BSD Jaya Service melayani pemasangan &amp; servis rolling door di seluruh Jabodetabek:</p>
       <div class="relative w-full h-48 rounded-xl border border-white/10 overflow-hidden">
-        <iframe title="Peta area layanan BSD Jaya Service" src="https://www.google.com/maps?q=-6.3136439,106.7450265&z=11&output=embed" class="absolute inset-0 w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        <a href="https://maps.app.goo.gl/H3FjrLF9xFPuPQdN9" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Buka di Google Maps"></a>
+        <iframe title="Peta area layanan BSD Jaya Service" src="https://www.google.com/maps?q=-6.3471321,106.7020388&z=17&output=embed" class="absolute inset-0 w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a href="https://maps.app.goo.gl/DVHK9heY9fcKW3xC6" target="_blank" rel="noopener" class="absolute inset-0 z-10" aria-label="Buka di Google Maps"></a>
         <span class="absolute bottom-3 right-3 z-20 pointer-events-none bg-white/90 text-gray-900 text-xs font-medium px-3 py-1.5 rounded-full">Buka di Google Maps</span>
       </div>
       <div class="flex flex-wrap gap-2 mt-4">
@@ -321,7 +353,7 @@
         `Alamat: ${alamat}\n` +
         `Layanan: ${service}\n` +
         `Keluhan: ${keluhan || '-'}`;
-      const phone = '628987523009';
+      const phone = '62895320569807';
       window.open('https://wa.me/' + phone + '?text=' + encodeURIComponent(text), '_blank');
       closeContact();
     }
