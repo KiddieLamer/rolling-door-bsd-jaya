@@ -248,6 +248,8 @@
         media: [
           { src: 'asset/Pintu-rolling-door%20baru.jpg', caption: 'Contoh hasil pasang rolling door' },
           { src: 'asset/rollingdoor.mp4', caption: 'Video rolling door' },
+          { src: 'asset/Rolling-door.jpeg', caption: 'Rolling door' },
+          { src: 'asset/rollingdoordekstop.mp4', caption: 'Video rolling door' },
         ],
       },
       foldingGate: {
@@ -257,6 +259,7 @@
           { src: 'asset/Pintu-folding-gate-baru.jpg', caption: 'Folding gate model standar' },
           { src: 'asset/Pintu-folding-gate-baru-2.jpg', caption: 'Folding gate custom' },
           { src: 'asset/pintu-folding-gate-baru.mp4', caption: 'Video folding gate' },
+          { src: 'asset/Pintu-folding-gate-baru-1.mp4', caption: 'Video folding gate' },
         ],
       },
       service: {
@@ -264,6 +267,8 @@
         description: 'Servis & perbaikan: ganti karet, motor listrik, remote, hingga tune-up berkala. Semua layanan bergaransi.',
         media: [
           { src: 'asset/jasa%20service%20rolling%20door.jpg', caption: 'Teknisi kami sedang servis' },
+          { src: 'asset/service-rolling-door.mp4', caption: 'Video servis' },
+          { src: 'asset/servide-rolling-door.jpeg', caption: 'Servis rolling door' },
         ],
       },
     };
@@ -349,10 +354,11 @@
       const service = f.service.value;
       const keluhan = f.keluhan.value.trim();
       const text =
-        `Halo BSD Jaya Service, saya *${nama}*.\n` +
+        `Halo, saya *${nama}*.\n\n` +
         `Alamat: ${alamat}\n` +
         `Layanan: ${service}\n` +
-        `Keluhan: ${keluhan || '-'}`;
+        `Pesan: ${keluhan || '-'}\n\n` +
+        `Mohon info & penawarannya.`;
       const phone = '62895320569807';
       window.open('https://wa.me/' + phone + '?text=' + encodeURIComponent(text), '_blank');
       closeContact();
